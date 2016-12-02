@@ -1,6 +1,5 @@
 Welcome to the alfredniitcollaborationportal wiki!
 
 
-#Collaborationportal
+#Collaboration portal web app
 
-* dfgrf
