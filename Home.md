@@ -1,5 +1,4 @@
-Welcome to the alfredniitcollaborationportal wiki!
+# **COLLAB-O'-MATIC - A Collaboration portal based web application**
 
 
-#Collaboration portal web app
 
