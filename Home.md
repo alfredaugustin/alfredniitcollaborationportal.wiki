@@ -1,6 +1,6 @@
 ### **Welcome to my humble home, the WIKI of my project: COLLAB-O'-MATIC !**
 
-Here, you will be looking at the detailed documentation and implementation of my project. I won't recommend that you sit for long hours to just read every detail just so that you don't miss them. I have condensed my explanation and made them to the point for easy understanding. The following are the contents of my project, wherein I have included them in the additional pages that you can see on top of the right-side's sidebar: 
+Here, you will be looking at the detailed documentation and implementation of my project. I won't recommend that you sit for long hours to just read every detail just so that you don't miss them. I have condensed my explanation and made them to the point for easy understanding. The following are the contents of my project, wherein I have included them in the additional **Pages** that you can see on top of the right-side's sidebar: 
 
 1. Introduction
 2. An Ode to RESTful Web Services
