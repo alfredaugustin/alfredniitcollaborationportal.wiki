@@ -8,3 +8,5 @@ Here, you will be looking at the detailed documentation and implementation of my
 4. **[The Front-end](https://github.com/alfredaugustin/alfredniitcollaborationportal/wiki/4.-The-Frontend)**
 5. **[A Visual Walk-through](https://github.com/alfredaugustin/alfredniitcollaborationportal/wiki/5.-A-Visual-Walk-through)**
 6. **[Future Enhancements](https://github.com/alfredaugustin/alfredniitcollaborationportal/wiki/6.-Future-Enhancements)**
+
+To view the source code and implementation, [click here](https://github.com/alfredaugustin/alfredniitcollaborationportal)
