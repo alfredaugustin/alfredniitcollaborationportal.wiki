@@ -2,9 +2,9 @@
 
 Here, you will be looking at the detailed documentation and implementation of my project. I won't recommend that you sit for long hours to just read every detail just so that you don't miss them. I have condensed my explanation and made them to the point for easy understanding. The following are the contents of my project, wherein I have included them in the additional **Pages** that you can see on top of the right-side's sidebar: 
 
-1. **Introduction**
-2. **An Ode to RESTful Web Services**
-3. **The Back-end**
-4. **The Front-end**
-5. **A Visual Walk-through**
-6. **Future Enhancements**
+1. **[Introduction](https://github.com/alfredaugustin/alfredniitcollaborationportal/wiki/1.-Introduction)**
+2. **[An Ode to RESTful Web Services](https://github.com/alfredaugustin/alfredniitcollaborationportal/wiki/2.-An-Ode-to-RESTful-web-services)**
+3. **[The Back-end](https://github.com/alfredaugustin/alfredniitcollaborationportal/wiki/3.-The-Backend)**
+4. **[The Front-end](https://github.com/alfredaugustin/alfredniitcollaborationportal/wiki/4.-The-Frontend)**
+5. **[A Visual Walk-through](https://github.com/alfredaugustin/alfredniitcollaborationportal/wiki/5.-A-Visual-Walk-through)**
+6. **[Future Enhancements](https://github.com/alfredaugustin/alfredniitcollaborationportal/wiki/6.-Future-Enhancements)**
