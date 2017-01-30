@@ -1,5 +1,3 @@
-### **Welcome to my humble home, the WIKI of my project: COLLAB-O'-MATIC !**
-
 Here, you will be looking at the detailed documentation and implementation of the project. I won't recommend that you sit for long hours to just read every detail just so that you don't miss them. I have condensed the explanation and made them to the point for easy understanding. The following are the contents of the project: 
 
 1. **[Introduction](https://github.com/alfredaugustin/alfredniitcollaborationportal/wiki/1.-Introduction)**
