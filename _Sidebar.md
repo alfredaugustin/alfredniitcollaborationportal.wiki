@@ -1,1 +1,0 @@
-From being a one-man army to being a soldier in the army
